@@ -28,7 +28,7 @@ waf3-*
 CMakeSettings.json
 CMakeFiles
 CMakeCache.txt
-Makefile
+# Makefile
 
 # Android Studio/Gradle
 .gradle/
@@ -45,7 +45,9 @@ local.properties
 *.log
 
 build
+tools
 *.tar.gz
+*.zip
 *.Dockerfile
 .cache
 .direnv

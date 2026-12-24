@@ -11,19 +11,21 @@ This mod uses [Portable Half-Life SDK](https://github.com/FWGS/hlsdk-portable).
 You will need to have a (preferably rootless) Docker or Podman set up. And some other packages:
 
 ```shell
-sudo apt install wget make
+sudo apt install wget make unzip
 ```
 
 #### Building
 
-TODO: Add steps to build the map
-
 1. Edit `MOD_DIR` in the `Makefile` to use your "Half-Life" Steam folder.
-1. Fetch Steam runtime and runtime docker, and build it:
+1. Fetch Steam runtime, runtime docker and also map compile tools unziping them:
    ```shell
-   make fetch-runtime-gz && make fetch-runtime-docker && make build-steam-runtime
+   make fetch-all-linux
    ```
-1. Build:
+1. Build steam runtime:
+   ```shell
+   make build-steam-runtime
+   ```
+1. Build mod and map:
    ```shell
    make build
    ```

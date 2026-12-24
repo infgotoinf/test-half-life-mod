@@ -16,17 +16,9 @@
       {
         devShells.default = pkgs.mkShell {
           packages = with pkgs; [
-            glibc
-            udev
-            libdrm
-            libgbm
-            libGL
-            SDL2
-            # dotnet-sdk
-            # vulkan-loader
-            # fontconfig
-            # cairo
-            # freetype
+            gnumake
+            wget
+            unzip
           ];
         };
       }
