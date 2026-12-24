@@ -1,4 +1,4 @@
-# Test Half-Life Mod [![Build Status](https://github.com/infgotoinf/test-half-life-mod/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/infgotoinf/test-half-life-mod/actions/workflows/build.yml) [![Windows Build Status](https://ci.appveyor.com/api/projects/status/github/infgotoinf/test-half-life-mod?svg=true)](https://ci.appveyor.com/project/a1batross/hlsdk-portable)
+# Test Half-Life Mod
 
 This mod uses [Portable Half-Life SDK](https://github.com/FWGS/hlsdk-portable).
 
