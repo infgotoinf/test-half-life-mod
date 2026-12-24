@@ -33,4 +33,4 @@ sudo apt install wget make unzip
    ```shell
    make run
    ```
-   Then inside Half-Life console ('\`' key) type `map ...`
+   Then inside Half-Life console (\` key) type `map test-map`
