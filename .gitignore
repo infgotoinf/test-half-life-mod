@@ -43,3 +43,9 @@ local.properties
 #Finder cache
 .DS_Store
 *.log
+
+build
+*.tar.gz
+*.Dockerfile
+.cache
+.direnv

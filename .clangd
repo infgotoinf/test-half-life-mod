@@ -1,0 +1,9 @@
+CompileFlags:
+  Add:
+    - -m32
+    - -Ipublic
+    - -Icommon
+    - -Iengine
+    - -Idlls
+    - -include
+    - extdll.h
