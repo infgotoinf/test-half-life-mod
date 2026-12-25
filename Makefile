@@ -9,6 +9,8 @@ MAP_FILE   ?= test-map.map
 MOD_DIR    ?= ~/.local/share/Steam/steamapps/common/Half-Life/${MOD_NAME}
 
 
+all: help
+
 fetch-all-linux: fetch-runtime-gz fetch-runtime-gz fetch-zhlt-linux
 
 fetch-runtime-gz:
@@ -54,10 +56,6 @@ build-map:
 	    && $$tools_dir/hlbsp_x64 ${MOD_DIR}/maps/${MAP_FILE} -chart \
 	    && $$tools_dir/hlvis_x64 ${MOD_DIR}/maps/${MAP_FILE} \
 	    && $$tools_dir/hlrad_x64 ${MOD_DIR}/maps/${MAP_FILE} -chart
-
-test:
-	export lol="sasd" && \
-	echo $$lol
 
 
 run:
