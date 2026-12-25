@@ -268,3 +268,25 @@ void CFuncFader2::FadeInThink()
 // #2.4 https://www.youtube.com/watch?v=yC5ZIlJWqGs&list=PLZmAT317GNn19tjUoC9dlT8nv4f8GHcjy&index=9
 // #2.5 https://www.youtube.com/watch?v=vCcWtpswo0A&list=PLZmAT317GNn19tjUoC9dlT8nv4f8GHcjy&index=10
 // #3 https://www.youtube.com/watch?v=FODkM_WU3NU&list=PLZmAT317GNn19tjUoC9dlT8nv4f8GHcjy&index=11
+
+class CFuncExplode : public CBaseEntity
+{
+public:
+    void Spawn() override;
+    void Touch(CBaseEntity* pOther) override;
+};
+
+LINK_ENTITY_TO_CLASS(trigger_explode, CFuncExplode);
+
+void CFuncExplode::Spawn()
+{
+    pev->movetype = MOVETYPE_NONE;
+    pev->solid = SOLID_TRIGGER;
+    SET_MODEL(edict(), STRING(pev->model));
+}
+
+void CFuncExplode::Touch(CBaseEntity* pOther)
+{
+    Vector position = pOther->pev->origin + (pOther->pev->maxs + pOther->pev->mins) * 0.5f;
+    ExplosionCreate(position, pev->angles, edict(), 100, FALSE);
+}
