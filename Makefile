@@ -11,7 +11,7 @@ MOD_DIR    ?= ~/.local/share/Steam/steamapps/common/Half-Life/${MOD_NAME}
 
 all: help
 
-fetch-all-linux: fetch-runtime-gz fetch-runtime-gz fetch-zhlt-linux
+fetch-all-linux: fetch-runtime-gz fetch-runtime-docker fetch-zhlt-linux
 
 fetch-runtime-gz:
 	wget https://repo.steampowered.com/steamrt-images-scout/snapshots/latest-public-stable/com.valvesoftware.SteamRuntime.Sdk-i386-scout-sysroot.tar.gz
